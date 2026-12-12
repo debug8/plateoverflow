@@ -3,20 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlateOverflow</title>
-<meta name="description" content="PlateOverflow — a barbell and dumbbell plate calculator for Android. Works offline.">
-<link rel="stylesheet" href="style.css">
+<title>PlateOverflow: plate calculator for your gym’s real plates</title>
+<meta name="description" content="Plate calculator for Android. Uses the plates your gym actually has: kg and lb, nearest reachable weight, 1RM. Offline, no ads, no data collected.">
+<link rel="alternate" hreflang="en" href="https://plateoverflow.com/">
+<link rel="alternate" hreflang="uk" href="https://plateoverflow.com/uk/">
+<link rel="icon" href="assets/img/icon-512.png">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<main>
-  <h1>PlateOverflow</h1>
-  <p class="muted">Plate calculator for barbells and dumbbells · Android</p>
-  <p>PlateOverflow tells you which plates to load for a target weight, using the plates your gym actually has — kilograms, pounds or both. It works fully offline, without an account.</p>
-  <ul>
-    <li><a href="privacy/">Privacy policy</a> · <a href="privacy/#uk">Політика конфіденційності</a></li>
-    <li>Contact: <a href="mailto:plateoverflow@gmail.com">plateoverflow@gmail.com</a></li>
-  </ul>
-  <footer>© 2026 Zalizo Apps</footer>
+<header class="hero">
+<div class="wrap">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img src="assets/img/icon-512.png" alt="">PlateOverflow</a>
+    <a href="guide/index.html">Guide</a>
+    <a href="privacy/index.html">Privacy</a>
+    <a href="uk/index.html" hreflang="uk" lang="uk">Українська</a>
+  </nav>
+  <div class="grid">
+    <div>
+      <div class="stripes" aria-hidden="true"><i style="background:var(--yellow);height:28px"></i><i style="background:var(--blue);height:34px"></i><i style="background:var(--red);height:40px"></i></div>
+      <h1>Plate calculator for your gym’s real plates.</h1>
+      <p class="lead">PlateOverflow tells you exactly which plates to load for any target weight, using the plates your gym actually has. kg and lb, 1RM, fully offline.</p>
+      <div class="store">
+        <!-- TODO: official "Get it on Google Play" badge (from Google's badge generator, per Google brand rules).
+             Put the file in assets/badges/ and wrap it in a link to
+             https://play.google.com/store/apps/details?id=com.plateoverflow
+             The link works for everyone only after the production release. -->
+      </div>
+      <p class="note">Android · no account · no ads · no data collected</p>
+    </div>
+    <img class="shot" src="assets/img/en/s1.webp" width="540" height="1200" alt="PlateOverflow: 89.5 kg on a 20 kg bar, plates drawn to scale and listed per side">
+  </div>
+</div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Load the bar</h2>
+    <p class="lead">Enter a target weight and see the plates for each side, drawn to scale and listed in loading order. The calculator knows your gym: which plates exist, how many of each, which bar and which collars.</p>
+    <div class="phones">
+      <img src="assets/img/en/s1.webp" width="540" height="1200" loading="lazy" alt="Barbell loaded to 89.5 kg">
+      <img src="assets/img/en/s2.webp" width="540" height="1200" loading="lazy" alt="EZ bar loaded to 28 kg">
+      <img src="assets/img/en/s3.webp" width="540" height="1200" loading="lazy" alt="One-rep max with seven formulas and the percentage table">
+      <img src="assets/img/en/s4.webp" width="540" height="1200" loading="lazy" alt="Reps table: weight for 1 to 20 reps">
+    </div>
+  </section>
+
+  <section>
+    <div class="feat">
+      <div><h3>When the weight isn’t reachable</h3><p>No gym has every plate. PlateOverflow never just says “impossible”: it finds the nearest weight you can actually load, shows the difference and offers the neighbouring options.</p></div>
+      <div><h3>kg and lb, exactly</h3><p>Kilogram bar with pound plates? A home gym put together from two sets? Every plate, bar and collar has its own unit, and the math is exact, down to 1/16 lb microplates.</p></div>
+      <div><h3>One-rep max</h3><p>Estimate your 1RM with seven established formulas. Every row of the percentage table opens in the plate calculator: tap a row to load it. Plus a Reps table and an RPE chart.</p></div>
+      <div><h3>Dumbbells <span class="tag">PRO</span></h3><p>Plates per side for one dumbbell or a pair, on the same screen as the barbell.</p></div>
+      <div><h3>Made for the gym</h3><p>Large buttons and steppers instead of the keyboard. Plate counts always per side. Light and dark theme, the screen stays awake.</p></div>
+      <div><h3>Offline, nothing collected</h3><p>No account, no ads, no tracking. Works without internet. English, Ukrainian, Spanish, French, German, Italian, Turkish and Indonesian.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>PlateOverflow Pro</h2>
+    <p class="lead">A one-time purchase, no subscription. The free version stays a complete plate calculator.</p>
+    <div class="pro">
+      <div><h3>Free</h3><ul><li>Full plate calculator</li><li>One gym, up to two barbells</li><li>1RM with all seven formulas</li></ul></div>
+      <div><h3>Pro adds</h3><ul><li>Unlimited gyms and barbells</li><li>The full Reps table and the full RPE mode</li><li>Dumbbells</li></ul></div>
+    </div>
+    <p class="note"><a href="guide/index.html">How to use PlateOverflow →</a></p>
+  </section>
+
+  <p class="disclaimer">Actual plate, bar and collar weights may differ from their nominal values, so double-check what is on the bar. 1RM figures are estimates.</p>
 </main>
+
+<footer>
+<div class="wrap">
+  <a href="guide/index.html">Guide</a><a href="privacy/index.html">Privacy policy</a><a href="mailto:plateoverflow@gmail.com">plateoverflow@gmail.com</a><a href="uk/index.html" hreflang="uk" lang="uk">Українська</a><br>
+  © 2026 Zalizo Apps
+</div>
+</footer>
 </body>
 </html>
