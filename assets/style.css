@@ -91,6 +91,9 @@ footer a{display:inline-block;margin:0 16px 8px 0;padding:4px 0}
 .article figure{margin:20px 0 24px}
 .article figure img{width:min(280px,100%);border-radius:20px;border:1px solid var(--line)}
 .article figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.shots{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0 24px}
+.shots figure{margin:0;flex:0 1 220px;min-width:0}
+.shots figure img{width:100%}
 .ui{font-weight:600}
 .tip{background:var(--surface);border-radius:14px;padding:14px 18px;margin:16px 0;font-size:16px}
 .tip p:last-child{margin:0}

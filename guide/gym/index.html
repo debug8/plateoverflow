@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gym and barbells — PlateOverflow guide</title>
+<meta name="description" content="The gym’s equipment, barbell editor, collars, a new barbell, gym editor">
+<link rel="alternate" hreflang="en" href="https://plateoverflow.com/guide/gym/">
+<link rel="alternate" hreflang="uk" href="https://plateoverflow.com/uk/guide/gym/">
+<link rel="icon" href="../../assets/img/icon-512.png">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <nav class="nav">
+    <a class="brand" href="../../index.html"><img src="../../assets/img/icon-512.png" alt="">PlateOverflow</a>
+    <a href="../../guide/index.html">Guide</a>
+    <a href="../../privacy/index.html">Privacy</a>
+    <a href="../../uk/guide/gym/index.html" hreflang="uk" lang="uk">Українська</a>
+  </nav>
+</div></header>
+<div class="wrap doc">
+  <nav class="toc" aria-label="Contents">
+    <a class="back" href="../../guide/index.html">Guide</a>
+    <ol><li><a href="../../guide/start/index.html">First start</a></li><li><a href="../../guide/load/index.html">Load the bar</a></li><li><a href="../../guide/gym/index.html" aria-current="page">Gym and barbells</a></li><li><a href="../../guide/gyms/index.html">Several gyms</a></li><li><a href="../../guide/unreachable/index.html">When the weight isn’t reachable</a></li><li><a href="../../guide/units/index.html">kg and lb</a></li><li><a href="../../guide/dumbbells/index.html">Dumbbells</a></li><li><a href="../../guide/one-rep-max/index.html">1RM, Reps and RPE</a></li><li><a href="../../guide/pro/index.html">Free and Pro</a></li><li><a href="../../guide/faq/index.html">Frequently asked questions</a></li><li><a href="../../guide/settings/index.html">Settings</a></li></ol>
+  </nav>
+  <main class="article">
+    <h1>Gym and barbells</h1>
+
+<h2>Two levels: the gym and the barbell</h2>
+<ul>
+<li><b>The gym</b> is the stock of equipment in one room: bars, collars and plates, each plate with the number of pieces. Every item has its own unit, kg or lb.</li>
+<li><b>A barbell</b> (setup) is assembled from that stock for a particular lift: one bar, the collars and the plates you use with it. For example Main barbell on the Olympic bar with all plates, and an EZ bar with small plates only.</li>
+</ul>
+<p>Plates are not copied into a barbell, it only refers to the gym’s plates. One set of 20 kg plates serves every barbell in the gym: change their number in the gym, and it changes everywhere. A barbell can take fewer of them than the gym has, but not other plates.</p>
+<p>Each barbell is edited on its own and remembers its own last weight. The app doesn’t track that plates are already on another barbell: every barbell counts all the gym’s plates as free. A gym always has at least one barbell.</p>
+<div class="tip"><p>In short: change the <b>gym</b> when the equipment in the room changes; change a <b>barbell</b> when you want a different bar, collars or plates for one lift.</p></div>
+<h2>Edit a barbell</h2>
+<p>Long-press the barbell chip, or tap the picture and choose <span class="ui">Edit setup</span>. Changes are applied only when you tap <span class="ui">Save</span>.</p>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/setup-edit.webp" width="540" height="1078" loading="lazy" alt="Edit setup: name and bar"><figcaption>Name and bar.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/setup-collars-plates.webp" width="540" height="1078" loading="lazy" alt="Edit setup: collars and plates"><figcaption>Collars and plates of the gym.</figcaption></figure>
+</div>
+<ul>
+<li><span class="ui">Name</span> and <span class="ui">Bar</span>: one of the gym’s bars.</li>
+<li><span class="ui">Collars</span>: which of the gym’s collars this barbell uses. You can tick several; the first one is preferred, the arrows change the order. No collars ticked means the barbell has none.</li>
+<li><span class="ui">Plates</span>: tick the plates to use; <span class="ui">All</span> and <span class="ui">None</span> tick or clear them all.</li>
+<li><span class="ui">Mix kilogram and pound plates</span>: allows kg and lb plates on one bar (<a href="../../guide/units/index.html">kg and lb</a>).</li>
+</ul>
+<h2>How many plates a barbell takes</h2>
+<p>Under each plate you see <span class="ui">all (8 pcs)</span>: the barbell may use every such plate in the gym. − and + in the row set a limit in pairs, for example <span class="ui">4 of 6</span>: not more than four, even if the gym has six. Going above what the gym has adds plates to the gym, and the row shows it, for example <span class="ui">Gym: 6 → 10</span>. An example of limits is the EZ barbell below.</p>
+<h2>What the gym is missing</h2>
+<p><span class="ui">New bar</span>, <span class="ui">New collar</span>, <span class="ui">New plate</span> and <span class="ui">Plate set</span> are right in the barbell editor. The new item goes into the gym straight away and is turned on only in this barbell; other barbells of the gym don’t get it. A message confirms it, for example <span class="ui">Collar “Competition” added to the gym “Standard metric”</span>.</p>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/new-collar.webp" width="540" height="1078" loading="lazy" alt="New collar"><figcaption><span class="ui">New collar</span>: type, unit, weight and thickness.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/setup-collar-on.webp" width="540" height="1078" loading="lazy" alt="Collar ticked"><figcaption>The new collar is ticked; arrows change the order.</figcaption></figure>
+</div>
+<ul>
+<li><b>Bar</b>: built-in (Olympic, Women's, Technique, EZ, Trap, Plate-loaded machine) or <span class="ui">Custom</span>, with unit, weight and sleeve length.</li>
+<li><b>Collar</b>: <span class="ui">Competition</span>, <span class="ui">Spring</span>, <span class="ui">Plastic (lock-jaw)</span> or <span class="ui">Custom</span>; unit, weight and thickness of one collar. Thickness takes room on the sleeve.</li>
+<li><b>Plate</b> or a <b>plate set</b>: one plate or several at once, with unit, number of pieces, colour and material.</li>
+</ul>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/new-bar.webp" width="540" height="1078" loading="lazy" alt="New bar"><figcaption><span class="ui">New bar</span>: built-in or custom.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/setup-plates-bottom.webp" width="540" height="1078" loading="lazy" alt="End of the plate list"><figcaption>At the end: <span class="ui">New plate</span> and <span class="ui">Plate set</span>.</figcaption></figure>
+</div>
+<p>Existing plates of the gym: the pencil in a plate row opens that plate, <span class="ui">Edit gym plates</span> opens the gym editor. A change there applies to the whole gym, every barbell included.</p>
+<h2>Collars on the Barbell tab</h2>
+<p>When the barbell has collars, a row of chips appears above the plates: each collar and <span class="ui">No collar</span>, with the weight for each. Tap one to use it until the next target. The collars’ weight counts, so the plates change: 117.5 kg with 2.5 kg Competition collars is 25, 20 and 1.25 per side, without collars 25, 20, 2.5 and 1.25.</p>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/collars.webp" width="540" height="1078" loading="lazy" alt="Collars: Competition"><figcaption><span class="ui">Competition</span> chosen.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/no-collar.webp" width="540" height="1078" loading="lazy" alt="No collar"><figcaption><span class="ui">No collar</span> chosen.</figcaption></figure>
+</div>
+<h2>Add a barbell</h2>
+<p>On the <span class="ui">Barbell</span> tab tap <span class="ui">+</span> at the end of the chip row and choose <span class="ui">Barbell</span>. The <span class="ui">New setup</span> screen is the same editor; give a name, pick a bar, tick the collars and plates and tap <span class="ui">Add</span>.</p>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/add-sheet.webp" width="540" height="1078" loading="lazy" alt="What to add: Barbell or Dumbbells"><figcaption><span class="ui">+</span>: a barbell or dumbbells.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/new-setup.webp" width="540" height="1078" loading="lazy" alt="New setup with an EZ bar"><figcaption>A new barbell with the EZ 7.5 kg bar.</figcaption></figure>
+</div>
+<p>For example, an EZ bar doesn’t need heavy plates: 25 and 20 kg are not ticked, and 15 and 10 kg are limited to <span class="ui">6 of 8</span> and <span class="ui">4 of 6</span>. The new barbell becomes a chip next to <span class="ui">Main barbell</span> and remembers its own weight.</p>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/setup-limits.webp" width="540" height="1078" loading="lazy" alt="New setup: plate limits"><figcaption>Plate limits for the EZ bar.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/ez.webp" width="540" height="1078" loading="lazy" alt="EZ bar, 37 kg"><figcaption>The new barbell on the <span class="ui">Barbell</span> tab.</figcaption></figure>
+</div>
+<h2>Edit the gym</h2>
+<p>Tap the gym name at the top of the <span class="ui">Barbell</span> tab and then the pencil next to the gym, or go to <span class="ui">Settings → Gyms and setups</span>. Changes in the gym editor are saved immediately.</p>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/gym-list.webp" width="540" height="1078" loading="lazy" alt="List of gyms"><figcaption>The gym name at the top: the pencil edits.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/gym-editor.webp" width="540" height="1078" loading="lazy" alt="Gym editor"><figcaption>The gym editor: name, note, setups.</figcaption></figure>
+</div>
+<ul>
+<li><span class="ui">Name</span> and <span class="ui">Location note</span>, for example an address. Below them, a short summary: how many bars, collars and kinds of plates.</li>
+<li><span class="ui">Setups</span>: the gym’s barbells and dumbbells. The arrows set their order, which is the order of the chips on the <span class="ui">Barbell</span> tab; the bin deletes. Tap a barbell to open its editor. <span class="ui">Add setup</span> adds a barbell.</li>
+<li><span class="ui">Bars</span>: with weight and sleeve length; <span class="ui">Add bar</span>.</li>
+<li><span class="ui">Collars</span>: with weight and thickness; <span class="ui">Add collar</span>.</li>
+<li><span class="ui">Plates</span>: with number of pieces and thickness; − and + change how many the gym has. <span class="ui">Add plate</span> or <span class="ui">Add plate set</span>; after adding, the app asks <span class="ui">Add to setups?</span>: tick the barbells that should use the new plates.</li>
+<li><span class="ui">Dumbbell bars</span> and <span class="ui">Dumbbell plates</span> appear after the first dumbbells (<a href="../../guide/dumbbells/index.html">Dumbbells</a>).</li>
+</ul>
+<div class="shots">
+<figure><img src="../../assets/img/en/guide/gym-bars.webp" width="540" height="1078" loading="lazy" alt="Gym editor: bars"><figcaption>The gym’s bars.</figcaption></figure>
+<figure><img src="../../assets/img/en/guide/gym-collars-plates.webp" width="540" height="1078" loading="lazy" alt="Gym editor: collars and plates"><figcaption>The gym’s collars and plates.</figcaption></figure>
+</div>
+<p>Deleting a plate or a collar removes it from every barbell. Deleting a bar deletes the barbells on it; the last barbell of the gym gets another bar instead. The last bar of the gym can’t be deleted.</p>
+<div class="tip"><p>Without Pro: one gym and up to two barbells in it. <a href="../../guide/pro/index.html">What else is limited</a></p></div>
+
+<nav class="pager"><a href="../../guide/load/index.html"><small>← Previous</small>Load the bar</a><a class="next" href="../../guide/gyms/index.html"><small>Next →</small>Several gyms</a></nav>
+  </main>
+</div>
+<footer><div class="wrap">
+  <a href="../../index.html">PlateOverflow</a><a href="../../privacy/index.html">Privacy</a><a href="mailto:plateoverflow@gmail.com">plateoverflow@gmail.com</a><br>
+  © 2026 Zalizo Apps
+</div></footer>
+</body>
+</html>
