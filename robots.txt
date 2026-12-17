@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /test/
+
+Sitemap: https://plateoverflow.com/sitemap.xml
