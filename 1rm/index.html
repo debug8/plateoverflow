@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1RM calculator: estimate your one-rep max — PlateOverflow</title>
+<meta name="description" content="Free one-rep max calculator: seven formulas (Epley, Brzycki, Lombardi, O&#x27;Conner, Mayhew, Wathen, Lander), the median and a %1RM table. Works offline in your browser.">
+<link rel="alternate" hreflang="en" href="https://plateoverflow.com/1rm/">
+<link rel="alternate" hreflang="uk" href="https://plateoverflow.com/uk/1rm/">
+<link rel="icon" href="../assets/img/icon-512.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/onerm.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <nav class="nav">
+    <a class="brand" href="../index.html"><img src="../assets/img/icon-512.png" alt="">PlateOverflow</a>
+    <a href="../guide/index.html">Guide</a>
+    <a href="../1rm/index.html" aria-current="page">1RM calculator</a>
+    <a href="../privacy/index.html">Privacy</a>
+    <a href="../uk/1rm/index.html" hreflang="uk" lang="uk">Українська</a>
+  </nav>
+</div></header>
+<main class="wrap calc">
+  <h1>1RM calculator</h1>
+  <p class="lead">Enter the weight and reps of one set to estimate your one-rep max (1RM): the most you could lift once. The same seven formulas as in the PlateOverflow app.</p>
+  <noscript><div class="tip"><p>The calculator needs JavaScript. The formulas are listed below.</p></div></noscript>
+  <form id="calc" class="calc-form" hidden onsubmit="return false">
+    <div class="calc-row">
+      <label class="field"><span>Weight</span><input id="w" type="text" inputmode="decimal" autocomplete="off" value="75"></label>
+      <fieldset class="seg"><legend>Unit</legend>
+        <label><input type="radio" name="u" value="kg" checked><span>kg</span></label><label><input type="radio" name="u" value="lb"><span>lb</span></label>
+      </fieldset>
+    </div>
+    <div class="field"><label for="r">Reps</label>
+      <div class="stepper"><button type="button" id="minus" aria-label="Fewer reps">−</button><input id="r" type="number" inputmode="numeric" min="1" max="20" value="5"><button type="button" id="plus" aria-label="More reps">+</button></div>
+    </div>
+    <p class="warn" id="high" hidden>⚠ From 13 reps the estimate is unreliable.</p>
+    <p class="calc-msg" id="msg" aria-live="polite"></p>
+    <div id="out" aria-live="polite">
+      <div class="rm-box"><span>Your 1RM · <span id="rm-src"></span></span><output id="rm"></output></div>
+      <h2>Seven formulas</h2>
+      <p class="note">Tap a formula to build the table from it.</p>
+      <div class="fms" id="formulas"></div>
+      <h2>Percent of 1RM</h2>
+      <p class="note" id="basis"></p>
+      <table class="pct"><thead><tr><th>% of 1RM</th><th>Weight</th><th>Reps</th></tr></thead><tbody id="rows"></tbody></table>
+    </div>
+  </form>
+  <div class="tip calc-app"><h2>In the app</h2><p>In <a href="../index.html">PlateOverflow</a> a tap on any weight in this table opens it on the <b>Barbell</b> tab with the plates per side already counted, for your bars and plates. The app also has <b>Reps</b> (the weight for 1–20 reps) and an <b>RPE</b> chart, and works without internet. <a href="../guide/one-rep-max/index.html">How 1RM works in the app</a></p></div>
+  <h2>How it is calculated</h2>
+  <p>Each formula turns the weight <i>w</i> of a set of <i>r</i> reps into an estimated 1RM. With 1 rep the 1RM is the weight itself. The result is rounded to 0.01; the median is the middle of the seven values.</p>
+  <ul class="formula-list"><li>Epley / Wendler: <i>w</i> × (1 + <i>r</i> / 30)</li><li>Brzycki: <i>w</i> × 36 / (37 − <i>r</i>)</li><li>Lombardi: <i>w</i> × <i>r</i><sup>0.10</sup></li><li>O'Conner: <i>w</i> × (1 + 0.025 × <i>r</i>)</li><li>Mayhew: 100 <i>w</i> / (52.2 + 41.9 × e<sup>−0.055 <i>r</i></sup>)</li><li>Wathen: 100 <i>w</i> / (48.8 + 53.8 × e<sup>−0.075 <i>r</i></sup>)</li><li>Lander: 100 <i>w</i> / (101.3 − 2.67123 × <i>r</i>)</li></ul>
+  <p>The table shows 100 % to 30 % of the 1RM and roughly how many reps each weight allows, by the same formulas solved for <i>r</i>. By default both are taken from the median; tap a formula to use it instead.</p>
+  <p class="disclaimer">This is an estimate. Accuracy drops sharply beyond 5–6 reps. The result is not a recommendation to attempt this weight. The calculator runs in your browser: nothing is sent or stored.</p>
+</main>
+<footer><div class="wrap">
+  <a href="../index.html">PlateOverflow</a><a href="../guide/index.html">Guide</a><a href="../privacy/index.html">Privacy</a><a href="mailto:plateoverflow@gmail.com">plateoverflow@gmail.com</a><br>
+  © 2026 Zalizo Apps
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор 1RM: максимум на одне повторення — PlateOverflow</title>
+<meta name="description" content="Безкоштовний калькулятор 1RM: сім формул (Epley, Brzycki, Lombardi, O&#x27;Conner, Mayhew, Wathen, Lander), медіана й таблиця відсотків від 1RM. Працює в браузері без інтернету.">
+<link rel="alternate" hreflang="en" href="https://plateoverflow.com/1rm/">
+<link rel="alternate" hreflang="uk" href="https://plateoverflow.com/uk/1rm/">
+<link rel="icon" href="../../assets/img/icon-512.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/onerm.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <nav class="nav">
+    <a class="brand" href="../../uk/index.html"><img src="../../assets/img/icon-512.png" alt="">PlateOverflow</a>
+    <a href="../../uk/guide/index.html">Інструкція</a>
+    <a href="../../uk/1rm/index.html" aria-current="page">Калькулятор 1RM</a>
+    <a href="../../privacy/index.html#uk">Конфіденційність</a>
+    <a href="../../1rm/index.html" hreflang="en" lang="en">English</a>
+  </nav>
+</div></header>
+<main class="wrap calc">
+  <h1>Калькулятор 1RM</h1>
+  <p class="lead">Введіть вагу й кількість повторень одного підходу — калькулятор оцінить ваш максимум на одне повторення (1RM). Ті самі сім формул, що в застосунку PlateOverflow.</p>
+  <noscript><div class="tip"><p>Для калькулятора потрібен JavaScript. Формули — нижче.</p></div></noscript>
+  <form id="calc" class="calc-form" hidden onsubmit="return false">
+    <div class="calc-row">
+      <label class="field"><span>Вага</span><input id="w" type="text" inputmode="decimal" autocomplete="off" value="75"></label>
+      <fieldset class="seg"><legend>Одиниця</legend>
+        <label><input type="radio" name="u" value="kg" checked><span>кг</span></label><label><input type="radio" name="u" value="lb"><span>lb</span></label>
+      </fieldset>
+    </div>
+    <div class="field"><label for="r">Повторення</label>
+      <div class="stepper"><button type="button" id="minus" aria-label="Менше повторень">−</button><input id="r" type="number" inputmode="numeric" min="1" max="20" value="5"><button type="button" id="plus" aria-label="Більше повторень">+</button></div>
+    </div>
+    <p class="warn" id="high" hidden>⚠ Від 13 повторень оцінка ненадійна.</p>
+    <p class="calc-msg" id="msg" aria-live="polite"></p>
+    <div id="out" aria-live="polite">
+      <div class="rm-box"><span>Ваш 1RM · <span id="rm-src"></span></span><output id="rm"></output></div>
+      <h2>Сім формул</h2>
+      <p class="note">Торкніться формули, щоб побудувати таблицю від неї.</p>
+      <div class="fms" id="formulas"></div>
+      <h2>Відсотки від 1RM</h2>
+      <p class="note" id="basis"></p>
+      <table class="pct"><thead><tr><th>% від 1RM</th><th>Вага</th><th>Повторення</th></tr></thead><tbody id="rows"></tbody></table>
+    </div>
+  </form>
+  <div class="tip calc-app"><h2>У застосунку</h2><p>У <a href="../../uk/index.html">PlateOverflow</a> тап по будь-якій вазі з цієї таблиці відкриває її на вкладці <b>Диски</b> з уже порахованими дисками на сторону — для ваших грифів і дисків. Ще в застосунку є режим <b>Повторення</b> (вага на 1–20 повторень) і таблиця <b>RPE</b>, і він працює без інтернету. <a href="../../uk/guide/one-rep-max/index.html">Як працює 1RM у застосунку</a></p></div>
+  <h2>Як рахується</h2>
+  <p>Кожна формула перетворює вагу <i>w</i> підходу на <i>r</i> повторень в оцінку 1RM. З одним повторенням 1RM — це сама вага. Результат округлено до 0,01; медіана — середнє з семи значень.</p>
+  <ul class="formula-list"><li>Epley / Wendler: <i>w</i> × (1 + <i>r</i> / 30)</li><li>Brzycki: <i>w</i> × 36 / (37 − <i>r</i>)</li><li>Lombardi: <i>w</i> × <i>r</i><sup>0,10</sup></li><li>O'Conner: <i>w</i> × (1 + 0,025 × <i>r</i>)</li><li>Mayhew: 100 <i>w</i> / (52,2 + 41,9 × e<sup>−0,055 <i>r</i></sup>)</li><li>Wathen: 100 <i>w</i> / (48,8 + 53,8 × e<sup>−0,075 <i>r</i></sup>)</li><li>Lander: 100 <i>w</i> / (101,3 − 2,67123 × <i>r</i>)</li></ul>
+  <p>Таблиця показує від 100 % до 30 % від 1RM і орієнтовно скільки повторень можна зробити з кожною вагою — за тими самими формулами, розвʼязаними відносно <i>r</i>. За замовчуванням і те, і інше береться від медіани; торкніться формули, щоб рахувати за нею.</p>
+  <p class="disclaimer">Розрахунок є оцінкою. Точність суттєво падає після 5–6 повторень. Результат не є рекомендацією виконувати підйом такої ваги. Калькулятор працює у вашому браузері: нічого не надсилається й не зберігається.</p>
+</main>
+<footer><div class="wrap">
+  <a href="../../uk/index.html">PlateOverflow</a><a href="../../uk/guide/index.html">Інструкція</a><a href="../../privacy/index.html#uk">Конфіденційність</a><a href="mailto:plateoverflow@gmail.com">plateoverflow@gmail.com</a><br>
+  © 2026 Zalizo Apps
+</div></footer>
+</body>
+</html>
